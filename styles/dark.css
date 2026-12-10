@@ -1,20 +1,33 @@
+/*
+  Специально для тёмной темы при наличии класса,
+  здесь окажутся стили, которые нужно переопределить принудительно,
+  переключая тему
+*/
+
 :root.theme-dark {
-  --background-color: #000028;
-  --background-image: url('../images/cover-image-dark.png');
-  --accent-color: #ff0070;
-  --title-color: #db00ff;
-  --text-color: #f1b2ce;
-  --section-title-color: #ff0070;
-  --decor-text-color: #000028;
-  --decor-color: #ff0070;
-  --button-hover-color: rgb(255 0 112 / 40%);
-  --title-shadow-color: #ff0070;
+  --accent-text-color: #F1B2CE;
+  --accent-title-text-color: #DB00FF;
+  --accent-block-bg-color: #FF0070;
+  --accent-title-section-text-color: #FF0070;
+  --accent-block-text-color: #000028;
+  --accent-color-link-hover: #FF007066;
 }
 
 .theme-dark .page {
-  color-scheme: dark;
+  background-image: url("../images/cover-image-dark.png");
 }
 
-.theme-dark .header__rec {
-  display: flex;
+@media (prefers-color-scheme: dark) {
+  :root {
+    --accent-text-color: #F1B2CE;
+    --accent-title-text-color: #DB00FF;
+    --accent-block-bg-color: #FF0070;
+    --accent-title-section-text-color: #FF0070;
+    --accent-block-text-color: #000028;
+    --accent-color-link-hover: #FF007066;
+  }
+
+  .page {
+    background-image: url("../images/cover-image-dark.png");
+  }
 }

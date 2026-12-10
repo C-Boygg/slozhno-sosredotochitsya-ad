@@ -1,43 +1,55 @@
+/*
+  Специально для светлой темы при наличии класса.
+  Здесь окажутся стили, которые нужно переопределить принудительно,
+  переключая тему
+*/
+
 :root.theme-light {
-  --background-color: #fff1f7;
-  --background-image: url('../images/cover-image-light.png');
-  --accent-color: #ff8dcb;
-  --title-color: #ffc2e6;
-  --text-color: #353430;
-  --section-title-color: #353430;
-  --decor-text-color: #353430;
-  --decor-color: #353430;
-  --button-hover-color: rgb(50 49 45 / 40%);
-  --title-shadow-color: #ff0070;
+  --accent-text-color: #353430;
+  --accent-title-text-color: #FFC2E6;
+  --accent-block-bg-color: #FF8DCB;
+  --accent-title-section-text-color: #353430;
+  --accent-block-text-color: #353430;
+  --accent-color-link-hover: #35343066;
 }
 
 .theme-light .page {
-  color-scheme: light;
+  background-image: url("../images/cover-image-light.png");
 }
 
-.theme-light .header__rec {
+.theme-light .header__logo__rect::before {
   display: none;
+}
+
+.theme-light .header__logo__text {
+  display: none;
+}
+
+.theme-light .header__logo {
+  padding-left: 26px;
 }
 
 @media (prefers-color-scheme: light) {
   :root {
-    --background-color: #fff1f7;
-    --background-image: url('../images/cover-image-light.png');
-    --accent-color: #ff8dcb;
-    --title-color: #ffc2e6;
-    --text-color: #353430;
-    --section-title-color: #353430;
-    --decor-text-color: #353430;
-    --decor-color: #353430;
-    --button-hover-color: rgb(50 49 45 / 40%);
-    --title-shadow-color: #ff0070;
+    --accent-text-color: #353430;
+    --accent-title-text-color: #FFC2E6;
+    --accent-block-bg-color: #FF8DCB;
+    --accent-title-section-text-color: #353430;
+    --accent-block-text-color: #353430;
+    --accent-color-link-hover: #35343066;
   }
 
   .page {
-    color-scheme: light;
+    background-image: url("../images/cover-image-light.png");
   }
 
-  .header__rec {
+  .header__logo__rect::before {
     display: none;
+  }
+  .header__logo__text {
+    display: none;
+  }
+  .header__logo {
+    padding-left: 26px;
   }
 }
